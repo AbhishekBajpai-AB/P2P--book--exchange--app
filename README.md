@@ -10,7 +10,6 @@ A modern web application that facilitates peer-to-peer book exchanges between us
 Secure user authentication with role-based access control.
 
 <div align="center">
-  <img src="./screenshots/Login page.jpg" alt="Login Page" width="45%"/>
   <img src="./screenshots/Registeration page.jpg" alt="Registration Page" width="45%"/>
 </div>
 
@@ -26,7 +25,6 @@ Welcoming interface with featured books and easy navigation.
 Easy-to-use interface for managing your book collection.
 
 <div align="center">
-  <img src="./screenshots/Owner Dashboard.jpg" alt="Owner Dashboard" width="45%"/>
   <img src="./screenshots/add book page.jpg" alt="Add Book Page" width="45%"/>
 </div>
 
@@ -66,7 +64,7 @@ Seamless book exchange process between users.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Akshat394/p2p-book-exchange-app.git
+   git clone https://github.com/AbhishekBajpai-AB/P2P--book--exchange--app.git
    cd p2p-book-exchange-app
    ```
 
@@ -178,4 +176,4 @@ The application is deployed and accessible at:
 
 ---
 
-Made with ❤️ by Akshat Trivedi 
+Made with ❤️ by Abhishek Bajpai
