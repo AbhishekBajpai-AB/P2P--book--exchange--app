@@ -1,0 +1,27 @@
+{
+  "name": "p2p-book-exchange-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "clean": "node ./node_modules/rimraf/bin.js .next out",
+    "prebuild": "npm run clean"
+  },
+  "dependencies": {
+    "next": "14.1.0",
+    "react": "^18",
+    "react-dom": "^18",
+    "axios": "^1.6.7",
+    "react-icons": "^5.0.1",
+    "react-toastify": "^10.0.4"
+  },
+  "devDependencies": {
+    "eslint": "^8",
+    "eslint-config-next": "14.1.0",
+    "rimraf": "^5.0.5",
+    "cross-env": "^7.0.3"
+  }
+}
